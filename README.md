@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# 📦 StoneCandy 번역기 공식 배포 채널 안내
+# 📦 StoneCandy 번역기 매뉴얼 & 배포 페이지 안내
 
 StoneCandy 번역기의 **공식 배포는 허깅페이스 쪽에서** 하고 있습니다.<br>
 매뉴얼 및 다운로드는 아래 주소로 이동해 주세요.
